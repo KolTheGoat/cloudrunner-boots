@@ -1,0 +1,15 @@
+name: CloudrunnerBoots
+version: ${version}
+main: com.modforge.cloudrunner.CloudrunnerBootsPlugin
+api-version: "1.21"
+author: ModForge
+description: Craftable OP boots with air leap, forward burst movement, and safe landing.
+commands:
+  cloudrunner:
+    description: Gives the player Cloudrunner Boots.
+    usage: /cloudrunner
+    permission: cloudrunner.give
+permissions:
+  cloudrunner.give:
+    description: Allows giving Cloudrunner Boots.
+    default: op
